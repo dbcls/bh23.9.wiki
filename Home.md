@@ -1,5 +1,7 @@
 # 国内版バイオハッカソン BH23.9
 
+![bh23 9-logo](https://github.com/dbcls/bh23.9/assets/14998/edd0b882-2db7-4237-8744-078eff584a1c)
+
 ## 開催概要
 
 2023年9月25日から29日にかけて、白浜（和歌山県）にて国内のライフサイエンスデータベースの構築者と利用者向けの技術勉強会として、第14回 国内版バイオハッカソン BH23.9 を開催いたします。
@@ -107,8 +109,7 @@ Togothon の Slack の #bh23-9 チャンネルで参加者間の情報共有を�
 
 毎年１回、海外のデータベース・バイオインフォマティクスの研究者・開発者を迎えて国際版の BIoHackathon を開催しています。(2020, 2021, 2022年度は新型コロナ感染症のため休催）
 
-* http://www.biohackathon.org/
-  * https://2023.biohackathon.org/ (今年度のBH23は終了しました）
+* http://www.biohackathon.org/ (今年度の[BH23](https://2023.biohackathon.org/)は終了しました）
 
 また、国際版の BioHackathon 等に関するご案内や議論は下記のメーリングリストで行っております。こちらもぜひご登録ください。
 
@@ -120,7 +121,7 @@ Togothon の Slack の #bh23-9 チャンネルで参加者間の情報共有を�
 
 * これまでとこれからの [Togothon](https://github.com/dbcls/Togothon/wiki)
 
-== オーガナイザー ==
+### オーガナイザー
 
 * DBCLS: 佐久間, 高月, 守屋, 千葉, 小野, 山本, 川島, 片山
 
