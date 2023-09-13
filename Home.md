@@ -13,7 +13,7 @@
     * 上記、飛行機に連絡する便以外にも、[1時間に1本程度](https://meikobus.jp/common/pdf/scheduled/shirahama/timetable16.pdf)あり
   * [JR白浜駅バス時刻表](https://meikobus.jp/scheduled/shirahama/) 白浜駅 -> 新湯崎（ホテル最寄り停留所） 20-25分 / 410円
     * ルートが複数ありますので運行系統図も参照ください。三段壁、千畳口を経由する経路をご利用ください
-  * [大阪高速バス](https://meikobus.jp/highway/osaka/) -> 新湯崎 3.5時間
+  * [高速バス](https://meikobus.jp/highway/osaka/) 大阪 -> 新湯崎 3.5時間
 
 ## 開催趣旨
 
