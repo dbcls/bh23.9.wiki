@@ -9,6 +9,7 @@
 * 主催：[ライフサイエンス統合データベースセンター](https://dbcls.rois.ac.jp/) (DBCLS)
 * 開催期間：2023年9月25日(月)〜9月29日(金)
 * 開催場所：[ホテルシーモア SHIRAHAMA KEY TERRACE](https://www.keyterrace.co.jp/)（和歌山県西牟婁郡白浜町）
+  * [南紀白浜空港バス](http://shirahama-airport.jp/access/bus) 空港 - 新湯崎（ホテル最寄り停留所）
 
 ## 開催趣旨
 
