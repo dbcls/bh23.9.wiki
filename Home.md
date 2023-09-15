@@ -8,7 +8,7 @@
 
 * 主催：[ライフサイエンス統合データベースセンター](https://dbcls.rois.ac.jp/) (DBCLS)
 * 開催期間：2023年9月25日(月)〜9月29日(金)
-* 開催場所：[ホテルシーモア SHIRAHAMA KEY TERRACE](https://www.keyterrace.co.jp/)（和歌山県西牟婁郡白浜町）
+* 開催場所：[ホテルシーモア SHIRAHAMA KEY TERRACE](https://www.keyterrace.co.jp/)（和歌山県西牟婁郡白浜町）　6Fコンベンションホール
   * [南紀白浜空港バス時刻表](http://shirahama-airport.jp/access/bus) 空港 -> 新湯崎（ホテル最寄り停留所） 10分 / 320円 [現金のみ](https://meikobus.jp/scheduled/howto/)
     * 上記、飛行機に連絡する便以外にも、[1時間に1本程度](https://meikobus.jp/common/pdf/scheduled/shirahama/timetable16.pdf)あり
   * [JR白浜駅バス時刻表](https://meikobus.jp/scheduled/shirahama/) 白浜駅 -> 新湯崎（ホテル最寄り停留所） 20-25分 / 410円 [現金のみ](https://meikobus.jp/scheduled/howto/)
