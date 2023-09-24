@@ -11,6 +11,7 @@
 * 開催場所：[ホテルシーモア SHIRAHAMA KEY TERRACE](https://www.keyterrace.co.jp/)（和歌山県西牟婁郡白浜町）　6Fコンベンションホール
   * [南紀白浜空港バス時刻表](http://shirahama-airport.jp/access/bus) 空港 -> 新湯崎（ホテル最寄り停留所） 10分 / 320円 [現金のみ](https://meikobus.jp/scheduled/howto/)
     * 上記、飛行機に連絡する便以外にも、[1時間に1本程度](https://meikobus.jp/common/pdf/scheduled/shirahama/timetable16.pdf)あり
+    * タクシー: 空港 -> ホテル 1600円程度
   * [JR白浜駅バス時刻表](https://meikobus.jp/scheduled/shirahama/) 白浜駅 -> 新湯崎（ホテル最寄り停留所） 20-25分 / 410円 [現金のみ](https://meikobus.jp/scheduled/howto/)
     * ルートが複数ありますので運行系統図もご確認ください。三段壁、千畳口を通る経路をご利用ください
   * [高速バス](https://meikobus.jp/highway/osaka/) 大阪 -> 新湯崎 3.5時間
