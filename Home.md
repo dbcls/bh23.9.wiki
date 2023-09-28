@@ -91,7 +91,7 @@
 会期中に検討するテーマです。自由に追記・編集して頂ければと思います。
 
 * 課題出しページ → https://tinyurl.com/bh23-9-plan
-* 成果報告ページ → <s>https://tinyurl.com/bh23-9-wrapup</s> (準備中)
+* 成果報告ページ → https://tinyurl.com/bh23-9-wrapup
 
 ## その他
 
